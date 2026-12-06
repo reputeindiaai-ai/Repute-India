@@ -10,7 +10,7 @@ const home=fs.readFileSync('index.html','utf8').replace(/\r\n/g,'\n');
 const cut=(a,b)=>{const i=home.indexOf(a);const j=home.indexOf(b,i+a.length);if(i<0||j<0)throw new Error('marker missing: '+a+' … '+b);return home.slice(i,j)};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const WA='919737133331';
+const WA='919601930266';
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 
 /* ---------- shared pieces taken from the homepage ---------- */
@@ -334,7 +334,7 @@ const P=[
   related:['custom-crm-for-small-business','whatsapp-automation','real-estate-website-and-app'] }
 ];
 const bySlug=Object.fromEntries(P.map(p=>[p.slug,p]));
-const ORG={ "@type":"Organization","name":"Repute India AI","url":SITE+"/","logo":SITE+"/assets/logo-512.png","telephone":"+919737133331","email":"support@reputeindiaai.com",
+const ORG={ "@type":"Organization","name":"Repute India AI","url":SITE+"/","logo":SITE+"/assets/logo-512.png","telephone":"+919601930266","email":"support@reputeindiaai.com",
   "address":{"@type":"PostalAddress","streetAddress":"401, Besides Chamunda Restaurant, Aman Square, Petrol Pump, behind Fatehgunj, Fatehgunj","addressLocality":"Vadodara","addressRegion":"Gujarat","postalCode":"390008","addressCountry":"IN"} };
 
 function page(p){
@@ -537,7 +537,7 @@ ${NAV}<main>
 <section class="sec" style="padding-top:0">
   <div class="wrap"><div class="doc">
     <h2>Who we are</h2>
-    <p><b>Repute India AI</b>, 401, Besides Chamunda Restaurant, Aman Square, Petrol Pump, behind Fatehgunj, Fatehgunj, Vadodara, Gujarat 390008, India. Email <a href="mailto:support@reputeindiaai.com">support@reputeindiaai.com</a>, phone and WhatsApp +91 97371 33331.</p>
+    <p><b>Repute India AI</b>, 401, Besides Chamunda Restaurant, Aman Square, Petrol Pump, behind Fatehgunj, Fatehgunj, Vadodara, Gujarat 390008, India. Email <a href="mailto:support@reputeindiaai.com">support@reputeindiaai.com</a>, phone and WhatsApp +91 96019 30266.</p>
 
     <h2>What we collect</h2>
     <ul>
@@ -560,7 +560,7 @@ ${NAV}<main>
     <p>You can change your analytics choice here at any time:</p>
     <div class="demo-links" style="margin:6px 0 14px"><button type="button" class="btn btn-accent" onclick="riConsent(true);this.textContent='Analytics is on'">Allow analytics</button><button type="button" class="btn btn-ghost" onclick="riConsent(false);this.textContent='Analytics is off'">Turn analytics off</button></div>
     <h2>Privacy requests and complaints</h2>
-    <p><b>Email <a href="mailto:support@reputeindiaai.com">support@reputeindiaai.com</a> to access, correct or delete your data, or to withdraw your consent.</b> Please write from the email address or phone number you used with us, so we can find your details. You can also write to us at the address above or message +91 97371 33331.</p>
+    <p><b>Email <a href="mailto:support@reputeindiaai.com">support@reputeindiaai.com</a> to access, correct or delete your data, or to withdraw your consent.</b> Please write from the email address or phone number you used with us, so we can find your details. You can also write to us at the address above or message +91 96019 30266.</p>
     <p>If you are unhappy with how we have handled your information, contact us at the same email first. If you are in the UK or the EU you also have the right to complain to your data protection authority, and in India to the Data Protection Board.</p>
 
     <h2>Changes to this page</h2>
