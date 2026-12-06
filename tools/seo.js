@@ -5,6 +5,7 @@ const fs=require('fs'),cp=require('child_process');
 const SITE='https://reputeindiaai.com/';
 const TODAY=process.argv[2];
 const GA_ID='G-4C79ZY0CE7';
+const PIXEL_ID='WyArdUM5nJLRVE6yKjo9eJ';   // OpenAI ads pixel
 const NO_GA=new Set(['admin.html','dashboard.html','onboarding.html']);
 // EU + EEA + UK + Switzerland: analytics needs consent here
 const EU_UK=['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
@@ -35,6 +36,16 @@ for(const f of files){
       +"gtag('consent','default',Object.assign({analytics_storage:(eu||c==='denied')?'denied':'granted'},ads));"
       +"if(c)gtag('consent','update',{analytics_storage:c==='granted'?'granted':'denied'});})();"
       +"gtag('js',new Date());gtag('config','"+GA_ID+"');</script>",
+      // OpenAI ads pixel: measures leads (WhatsApp / call taps and enquiry form submissions).
+      // It is an advertising pixel, so for UK/EU visitors it loads only after they press Accept.
+      `<script>(function(w,d){var on=false;
+w.riPixel=function(){if(on||w.oaiq)return;on=true;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;
+var js=d.createElement('script');js.async=true;js.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';
+var f=d.getElementsByTagName('script')[0];f.parentNode.insertBefore(js,f);oaiq('init',{pixelId:'${PIXEL_ID}'});};
+function lead(){if(w.oaiq)oaiq('measure','lead_created',{type:'customer_action'});}
+var r=w.__ri||{};if(r.choice==='granted'||(!r.eu&&r.choice!=='denied'))w.riPixel();
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href*="api.whatsapp.com"]');if(a)lead();});
+d.addEventListener('submit',function(){lead();},true);})(window,document);</script>`,
       '<script src="/assets/consent.js" defer></script>',
       '<!-- GA4:end -->'].join(nl)+nl);
   }

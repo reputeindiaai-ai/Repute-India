@@ -531,7 +531,7 @@ ${NAV}<main>
   <div class="wrap">
     <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Privacy</span></nav>
     <h1>Privacy <span class="it acc">policy</span></h1>
-    <p class="lead">This page explains what information Repute India AI collects on this website, why, and the choices you have. Last updated: 17 November 2026.</p>
+    <p class="lead">This page explains what information Repute India AI collects on this website, why, and the choices you have. Last updated: 6 December 2026.</p>
   </div>
 </section>
 <section class="sec" style="padding-top:0">
@@ -545,20 +545,21 @@ ${NAV}<main>
       <li><b>Messages.</b> If you contact us by WhatsApp, phone or email, we keep that conversation so we can reply and follow up.</li>
       <li><b>Accounts.</b> If you register for a client account, we store the details you enter: your name, business name, business category, phone number, email and city.</li>
       <li><b>Analytics.</b> We use Google Analytics 4 to understand how visitors use the site: pages viewed, the type of device and browser, and an approximate location. It uses cookies. For visitors in the UK and the EU, analytics stays off unless you press Accept.</li>
+      <li><b>Ad measurement.</b> We use the OpenAI ads pixel to measure whether our advertising leads to enquiries. It records page visits and taps on the WhatsApp, call and enquiry buttons, and it uses cookies. For visitors in the UK and the EU it stays off unless you press Accept.</li>
     </ul>
 
     <h2>What we use it for</h2>
-    <p>To reply to your enquiry, prepare a quote, deliver the work you ask for, and improve this website. We do not sell your information, and we do not use advertising cookies.</p>
+    <p>To reply to your enquiry, prepare a quote, deliver the work you ask for, and improve this website. We do not sell your information. The only advertising technology on this site is the ad-measurement pixel described above.</p>
 
     <h2>Who helps us run the site</h2>
-    <p>We use a small number of service providers, who process information on our behalf: Google (Analytics), Supabase (the database that stores enquiries and accounts, hosted in Singapore), Meta (WhatsApp), Resend (login emails), Render (application hosting) and GitHub (website hosting). Because of this, your information may be processed outside your own country.</p>
+    <p>We use a small number of service providers, who process information on our behalf: Google (Analytics), OpenAI (ad measurement), Supabase (the database that stores enquiries and accounts, hosted in Singapore), Meta (WhatsApp), Resend (login emails), Render (application hosting) and GitHub (website hosting). Because of this, your information may be processed outside your own country.</p>
 
     <h2>How long we keep it</h2>
     <p>We keep enquiry and account details for as long as we need them to reply to you and to do business with you. You can ask us to delete them at any time.</p>
 
     <h2>Your choices</h2>
-    <p>You can change your analytics choice here at any time:</p>
-    <div class="demo-links" style="margin:6px 0 14px"><button type="button" class="btn btn-accent" onclick="riConsent(true);this.textContent='Analytics is on'">Allow analytics</button><button type="button" class="btn btn-ghost" onclick="riConsent(false);this.textContent='Analytics is off'">Turn analytics off</button></div>
+    <p>You can change your analytics and ad-measurement choice here at any time:</p>
+    <div class="demo-links" style="margin:6px 0 14px"><button type="button" class="btn btn-accent" onclick="riConsent(true);this.textContent='Both are on'">Allow analytics and ad measurement</button><button type="button" class="btn btn-ghost" onclick="riConsent(false);this.textContent='Both are off'">Turn both off</button></div>
     <h2>Privacy requests and complaints</h2>
     <p><b>Email <a href="mailto:support@reputeindiaai.com">support@reputeindiaai.com</a> to access, correct or delete your data, or to withdraw your consent.</b> Please write from the email address or phone number you used with us, so we can find your details. You can also write to us at the address above or message +91 96019 30266.</p>
     <p>If you are unhappy with how we have handled your information, contact us at the same email first. If you are in the UK or the EU you also have the right to complain to your data protection authority, and in India to the Data Protection Board.</p>

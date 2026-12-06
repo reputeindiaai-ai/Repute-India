@@ -4,6 +4,14 @@
 <!-- GA4:start -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4C79ZY0CE7"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null,tz='';try{c=localStorage.getItem('ri_consent')}catch(e){}try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var eu=/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)|Arctic\/)/.test(tz);window.__ri={eu:eu,choice:c};var ads={ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};gtag('consent','default',Object.assign({analytics_storage:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']},ads));gtag('consent','default',Object.assign({analytics_storage:(eu||c==='denied')?'denied':'granted'},ads));if(c)gtag('consent','update',{analytics_storage:c==='granted'?'granted':'denied'});})();gtag('js',new Date());gtag('config','G-4C79ZY0CE7');</script>
+<script>(function(w,d){var on=false;
+w.riPixel=function(){if(on||w.oaiq)return;on=true;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;
+var js=d.createElement('script');js.async=true;js.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';
+var f=d.getElementsByTagName('script')[0];f.parentNode.insertBefore(js,f);oaiq('init',{pixelId:'WyArdUM5nJLRVE6yKjo9eJ'});};
+function lead(){if(w.oaiq)oaiq('measure','lead_created',{type:'customer_action'});}
+var r=w.__ri||{};if(r.choice==='granted'||(!r.eu&&r.choice!=='denied'))w.riPixel();
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href*="api.whatsapp.com"]');if(a)lead();});
+d.addEventListener('submit',function(){lead();},true);})(window,document);</script>
 <script src="/assets/consent.js" defer></script>
 <!-- GA4:end -->
 <meta charset="UTF-8">
