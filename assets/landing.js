@@ -45,7 +45,7 @@ function sendQuote(){
   var cut=function(s,n){ return s?s.slice(0,n):null; };
   if(g('cWeb')) return;                      /* spam trap was filled in: a bot, ignore it */
   var name=g('cName'), phone=g('cPhone');
-  if(!name && !phone){ alert('Please enter at least your name and phone number so we can reach you.'); return; }
+  if(!name || !phone){ alert('Please enter your name and phone number so we can reach you.'); return; }
   saveEnquiry({ name:cut(name,80), phone:cut(phone,20), email:cut(g('cEmail'),120), business:cut(g('cBiz'),120),
     service:cut(g('cService'),60), budget:cut(g('cBudget'),40), message:cut(g('cMsg'),1000), page:cut(location.pathname,200) });
   var text="Hi! I'd like to discuss a project with Repute India AI.\n\n"
@@ -53,6 +53,7 @@ function sendQuote(){
     +"\nBusiness: "+(g('cBiz')||'—')+"\nService: "+(g('cService')||'—')+"\nBudget: "+(g('cBudget')||'—')
     +(g('cMsg')?("\nMessage: "+g('cMsg')):'')+"\n\nPlease get in touch. Thank you!";
   track('generate_lead',{ service:g('cService'), budget:g('cBudget') });
+  if(typeof riLead==='function') riLead();   /* ads pixel: a real enquiry with name and phone */
   window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank');
 }
 

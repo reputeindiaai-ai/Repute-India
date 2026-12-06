@@ -9,9 +9,12 @@ w.riPixel=function(){if(on||w.oaiq)return;on=true;var q=function(){q.q.push(argu
 var js=d.createElement('script');js.async=true;js.src='https://bzrcdn.openai.com/sdk/oaiq.min.js';
 var f=d.getElementsByTagName('script')[0];f.parentNode.insertBefore(js,f);oaiq('init',{pixelId:'WyArdUM5nJLRVE6yKjo9eJ'});};
 function lead(){if(w.oaiq)oaiq('measure','lead_created',{type:'customer_action'});}
+/* enquiry and sign-up forms call this themselves, only after a valid, successful submit */
+w.riLead=lead;
+/* WhatsApp / call taps: at most one lead per visitor per browser session */
+function tapLead(){if(!w.oaiq)return;try{if(sessionStorage.getItem('ri_lead_tap'))return;sessionStorage.setItem('ri_lead_tap','1');}catch(e){if(w.__riTap)return;w.__riTap=1;}lead();}
 var r=w.__ri||{};if(r.choice==='granted'||(!r.eu&&r.choice!=='denied'))w.riPixel();
-d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href*="api.whatsapp.com"]');if(a)lead();});
-d.addEventListener('submit',function(){lead();},true);})(window,document);</script>
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"], a[href^="tel:"], a[href*="api.whatsapp.com"]');if(a)tapLead();});})(window,document);</script>
 <script src="/assets/consent.js" defer></script>
 <!-- GA4:end -->
 <meta charset="UTF-8">
