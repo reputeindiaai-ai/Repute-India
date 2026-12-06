@@ -276,13 +276,13 @@
       case 'bars':  return '<div class="b-bars">'+arr(b.items).map(h=>'<i style="height:'+Math.max(4,Math.min(100,h))+'%"></i>').join('')+'</div>';
       case 'chips': return '<div class="b-chips">'+arr(b.items).map(x=>'<span>'+e(x)+'</span>').join('')+'</div>';
       case 'rows':  return arr(b.items).map(x=>
-                      '<div class="b-row'+(x.goto?' tap" data-goto="'+e(x.goto)+'':'"')+'>' +
+                      '<div class="b-row'+(x.goto?' tap" data-goto="'+e(x.goto):'')+'">' +
                       (x.ic?'<div class="ic">'+e(x.ic)+'</div>':'') +
                       '<div class="m"><div class="nm">'+e(x.nm)+'</div>'+(x.sb?'<div class="sb">'+e(x.sb)+'</div>':'')+'</div>' +
                       (x.rt?'<span class="rt">'+e(x.rt)+'</span>':'') +
                       (x.goto?'<span class="chev">›</span>':'') + '</div>').join('');
       case 'cards': return arr(b.items).map(x=>
-                      '<div class="b-card'+(x.goto?' tap" data-goto="'+e(x.goto)+'':'"')+'>' +
+                      '<div class="b-card'+(x.goto?' tap" data-goto="'+e(x.goto):'')+'">' +
                       '<div class="t">'+e(x.t)+'</div><div class="d">'+e(x.d)+'</div></div>').join('');
       case 'plan':  return '<div class="b-plan">'+arr(b.items).map(m=>
                       '<div class="meal"><div class="h"><span class="t">'+e(m.t)+'</span><span class="c">'+e(m.c||'')+'</span></div>' +
